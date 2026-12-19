@@ -1,9 +1,11 @@
+/// Lists the images in the device gallery on Android and iOS.
+///
+/// The entry point is [GalleryImages]. See its documentation for a tour of
+/// the API.
+library;
 
-import 'all_gallery_images_platform_interface.dart';
-import 'model/StorageImages.dart';
-
-class GalleryImages {
-  Future<StorageImages?> getStorageImages() {
-    return AllGalleryImagesPlatform.instance.getStorageImages();
-  }
-}
+export 'src/gallery_album.dart';
+export 'src/gallery_exception.dart';
+export 'src/gallery_image.dart';
+export 'src/gallery_images.dart';
+export 'src/gallery_permission.dart';

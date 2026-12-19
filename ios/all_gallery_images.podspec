@@ -4,18 +4,20 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'all_gallery_images'
-  s.version          = '0.0.1'
-  s.summary          = 'A new Flutter project.'
+  s.version          = '1.0.0'
+  s.summary          = 'Lists the images in the device gallery on Android and iOS.'
   s.description      = <<-DESC
-A new Flutter project.
+Lists the images in the device gallery, and loads thumbnails or original files on demand.
+Also provides a photo picker that needs no permission.
                        DESC
-  s.homepage         = 'http://example.com'
+  s.homepage         = 'https://github.com/raju-muliyashiya/all_gallery_images'
   s.license          = { :file => '../LICENSE' }
-  s.author           = { 'Your Company' => 'email@example.com' }
+  s.author           = { 'Raju Muliyashiya' => 'https://github.com/raju-muliyashiya' }
   s.source           = { :path => '.' }
-  s.source_files = 'Classes/**/*'
+  s.source_files = 'all_gallery_images/Sources/all_gallery_images/**/*'
+  s.resource_bundles = {'all_gallery_images_privacy' => ['all_gallery_images/Sources/all_gallery_images/PrivacyInfo.xcprivacy']}
   s.dependency 'Flutter'
-  s.platform = :ios, '9.0'
+  s.platform = :ios, '15.0'
 
   # Flutter.framework does not contain a i386 slice.
   s.pod_target_xcconfig = { 'DEFINES_MODULE' => 'YES', 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'i386' }

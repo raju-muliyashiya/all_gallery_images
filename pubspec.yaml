@@ -1,26 +1,31 @@
 name: all_gallery_images
-description: Flutter plugin use to fetch all the images from the storage in Android and iOS .
-version: 0.1.0+1
-homepage: https://devblog.link
-repository: https://github.com/raju8000/all_gallery_images.git
+description: "Lists the images in the device gallery on Android and iOS, and loads thumbnails or original files on demand."
+version: 1.0.0
+homepage: https://www.appbot.in/
+repository: https://github.com/raju-muliyashiya/all_gallery_images
+issue_tracker: https://github.com/raju-muliyashiya/all_gallery_images/issues
+topics:
+  - gallery
+  - images
+  - photos
+  - photo-picker
+  - media
 
 environment:
-  sdk: ">=2.17.5 <3.0.0"
-  flutter: ">=2.5.0"
+  sdk: ^3.12.0
+  flutter: '>=3.44.0'
 
 dependencies:
   flutter:
     sdk: flutter
-  plugin_platform_interface: ^2.0.2
+  plugin_platform_interface: ^2.1.8
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-  flutter_lints: ^2.0.0
-
+  flutter_lints: ^6.0.0
 
 flutter:
-
   plugin:
     platforms:
       android:
